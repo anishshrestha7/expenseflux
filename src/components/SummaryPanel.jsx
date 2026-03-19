@@ -8,7 +8,7 @@ export default function SummaryPanel({ totalExpenses, topCategory, targetCurrenc
       <div className="flex-1 bg-gradient-to-br from-violet-600/20 to-fuchsia-600/10 border border-violet-500/20 rounded-[2rem] p-8 lg:p-10 backdrop-blur-xl relative overflow-hidden group">
         <div className="absolute top-0 right-0 w-48 h-48 lg:w-72 lg:h-72 bg-fuchsia-500/10 rounded-full blur-3xl group-hover:bg-fuchsia-500/20 transition-all"></div>
         <div className="flex justify-between items-start mb-6 lg:mb-10 relative z-10">
-          <span className="text-violet-200/70 font-medium tracking-wider uppercase text-sm lg:text-base">Total Balance</span>
+          <span className="text-violet-200/70 font-medium tracking-wider uppercase text-sm lg:text-base">Total Expense</span>
           <span className="p-3 lg:p-4 bg-white/5 rounded-2xl border border-white/10 text-violet-300">
             <DollarSign size={28} className="lg:scale-125" />
           </span>
